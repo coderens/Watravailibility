@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.db
+.env
+*.jks
+*.p12
+*.keystore
+android/local.properties
+android/.gradle/
+android/.idea/
+android/**/build/
+*.apk
+*.aab
+*.log
+watr-results*.json
