@@ -22,5 +22,8 @@ js = "\n".join(
 )
 out = base / "android/app/src/main/assets/index.html"
 out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text(html.replace("/*CSS*/", css).replace("/*JS*/", js), encoding="utf-8")
+page = html.replace("/*CSS*/", css).replace("/*JS*/", js)
+out.write_text(page, encoding="utf-8")
+# Copy published by GitHub Pages (main branch, /docs folder).
+(base / "docs/index.html").write_text(page, encoding="utf-8")
 print(out)
